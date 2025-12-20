@@ -1,0 +1,46 @@
+{
+  "nodes": {
+    "C1": {
+      "id": "C1",
+      "type": "claim",
+      "content": "Climate change is caused by human activity",
+      "supported_by": [
+        "P1",
+        "P2"
+      ],
+      "objected_by": [
+        "O1"
+      ]
+    },
+    "P1": {
+      "id": "P1",
+      "type": "premise",
+      "content": "CO2 levels have increased by 50% since the industrial revolution",
+      "supported_by": [],
+      "objected_by": []
+    },
+    "P2": {
+      "id": "P2",
+      "type": "premise",
+      "content": "Global temperature correlates with CO2 levels",
+      "supported_by": [
+        "S1"
+      ],
+      "objected_by": []
+    },
+    "S1": {
+      "id": "S1",
+      "type": "support",
+      "content": "Ice core data shows this correlation over 800,000 years",
+      "supported_by": [],
+      "objected_by": []
+    },
+    "O1": {
+      "id": "O1",
+      "type": "objection",
+      "content": "Natural climate cycles could explain the warming",
+      "supported_by": [],
+      "objected_by": []
+    }
+  }
+}
