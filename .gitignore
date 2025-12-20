@@ -1,0 +1,28 @@
+# Binaries
+go-argmap
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# Argument map data files (user-generated files)
+argmap.json
+argmap.txt
+
+# Allow example files
+!example_*.json
+!example_*.txt
+!README.md
